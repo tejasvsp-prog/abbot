@@ -22,5 +22,6 @@ Photos and logo come from the Wix draft (/images, with smaller copies in /images
    - "Titanic": what was the work?
    - "TC" under Sub-Bottom is written as Traverse City.
    - "Northwestern College" in the Wix bio is written as Northwestern Michigan College (NWMC in the notes).
-4. The Wix draft had Media and About pages. About is covered by Who we are on the home page. Media can be added when there is content for it.
-5. The Wix draft had social media icons. Send the links if you want them in the footer.
+4. Collaborations: each partner has an empty logo box and "Description coming soon." Send logos and a sentence or two for each.
+5. The Wix draft had Media and About pages. About is covered by Who we are on the home page. Media can be added when there is content for it.
+6. The Wix draft had social media icons. Send the links if you want them in the footer.
