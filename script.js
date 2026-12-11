@@ -33,5 +33,20 @@ if (form) form.addEventListener('submit', e => {
   location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 });
 
+// Fade content in as it scrolls into view
+const reveals = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const seen = new IntersectionObserver(entries => {
+    let n = 0; // items arriving together appear one after another
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.style.transitionDelay = Math.min(n++, 5) * 90 + 'ms';
+      e.target.classList.add('in');
+      seen.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  reveals.forEach(el => seen.observe(el));
+} else reveals.forEach(el => el.classList.add('in'));
+
 // Current year in the footer
 document.querySelectorAll('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
