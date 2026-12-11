@@ -1,26 +1,26 @@
 # Abbott Underwater Acoustics website
 
-A plain static site (HTML/CSS/JS) with no build step. Open `index.html` in a browser to preview it.
-It can be hosted anywhere static files are served: Netlify (drag and drop the folder), GitHub Pages, Cloudflare Pages,
-or any web host's file manager.
+Live: https://tejasvsp-prog.github.io/abbot/
 
-Pages: Home · Projects (all six categories, with a dropdown in the menu) · Collaborations · About · Contact
+A plain static site (HTML, CSS, a little JavaScript). No build step. It follows the design notes and the Wix draft:
+- Home: menu, logo, main image and text, Who we are, What we do (6 images with titles), Get in Touch with the Contact / Inquiries button, Depicting the Depths
+- Projects: Archeology, Infrastructure, Sub-Bottom Profiling, Search & Rescue, Research & Development, Education & Training
+- Collaborations
+- Contact (where the Contact / Inquiries button goes)
 
-Design follows the notebook: background #0A141A, titles #D8DCFA, text #FFFFFF, panels #14242B,
-Murs Gothic for headings (bundled in /fonts) and Quicksand for body text.
-All photos and the logo come from the Wix draft (in /images).
+Colors: background #0A141A, titles #D8DCFA, text #FFFFFF, main image text #14242B. Fonts: Murs Gothic (headings, in /fonts) and Quicksand (body).
+Photos and logo come from the Wix draft (/images, with smaller copies in /images/sm).
 
-## Still needed from Christina / Brian
-Placeholders are outlined with a dashed yellow box on the site.
-1. **Contact email and phone**: replace `info@example.com` in `contact.html` and in `script.js` (CONTACT_EMAIL), and the phone number.
-2. **Project descriptions**: each project card on `projects.html` has a one-line placeholder description. Real details, dates and photos would make these much stronger.
-3. **Please check these spellings and readings of the notes**:
-   - "McCarther Bridge, TN": should it be McArthur?
-   - "Conowingo Dam, PA": the notes say "CondWingo Dam". Conowingo Dam is in Maryland, on the PA border.
-   - "G.L. Stones": written as "Great Lakes Stones".
-   - "Pumakuy River", "Tarawa" (notes: "Tarwa"), "Alpena-Amberley Ridge" (notes: "Amberly Ridge"), "TC" = Traverse City.
-   - "Nuclear Plants" is placed under Infrastructure.
-   - Kongsberg "22 yrs, Prototype": written as 22 years of work including prototype field-testing.
-   - The Wix bio said "Northwestern College". It is changed to Northwestern Michigan College (NWMC in the notes).
-4. **Partner logos** (optional): Collaborations shows initials. Logos can go in `.partner-logo`.
-5. **Media page**: Wix had an empty MEDIA page. It is left out until there is content for it.
+## Still needed
+1. Contact email and phone: replace `info@example.com` in `contact.html` and `script.js` (CONTACT_EMAIL), and the phone number in `contact.html`.
+2. Project details: the descriptions use Brian's bio and public background on each site. Add specifics (year, client, what was found or delivered) if you have them.
+3. Please confirm:
+   - "McCarther Bridge, TN": is the name right?
+   - "Conowingo Dam, PA" (notes say "CondWingo"): the dam is on the Susquehanna River in Maryland, just south of the PA line. The site says "Susquehanna River".
+   - "G.L. Stones": what are these, and where?
+   - "Pumakuy River": where is it? I couldn't find it.
+   - "Titanic": what was the work?
+   - "TC" under Sub-Bottom is written as Traverse City.
+   - "Northwestern College" in the Wix bio is written as Northwestern Michigan College (NWMC in the notes).
+4. The Wix draft had Media and About pages. About is covered by Who we are on the home page. Media can be added when there is content for it.
+5. The Wix draft had social media icons. Send the links if you want them in the footer.
