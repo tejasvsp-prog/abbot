@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Abbott Underwater Acoustics</title>
+<meta name="description" content="Contact Abbott Underwater Acoustics about a project or inquiry.">
+<link rel="icon" href="images/logo-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="index.html" aria-label="Abbott Underwater Acoustics home">
+      <img src="images/logo-white.png" alt="">
+      <span class="logo-text">Abbott<small>Underwater Acoustics</small></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-drop"><a href="projects.html">Projects</a><ul class="drop"><li><a href="projects.html#archeology">Archeology</a></li><li><a href="projects.html#infrastructure">Infrastructure</a></li><li><a href="projects.html#sub-bottom">Sub-Bottom Profiling</a></li><li><a href="projects.html#search-rescue">Search & Rescue</a></li><li><a href="projects.html#research-development">Research & Development</a></li><li><a href="projects.html#education-training">Education & Training</a></li></ul></li>
+      <li><a href="collaborations.html">Collaborations</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="btn btn-sm" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+
+<section class="page-hero"><div class="wrap">
+  <span class="eyebrow">Get in touch</span><h1>Contact / Inquiries</h1>
+  <p>Tell us about your project and we'll get back to you.</p>
+</div></section>
+<section>
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <h2>Let's talk</h2>
+      <p>Whether it's a bridge inspection, an archaeological survey, a search or a training request, we're happy to discuss what you need.</p>
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:info@example.com" data-email class="todo">info@example.com</a></dd>
+        <dt>Phone</dt><dd class="todo">(000) 000-0000</dd>
+        <dt>Based in</dt><dd>Michigan, USA</dd>
+      </dl>
+    </div>
+    <form id="contact-form" class="reveal">
+      <div class="row2">
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <div class="row2">
+        <label>Organization<input name="org" autocomplete="organization"></label>
+        <label>Type of work<select name="type"><option value="">Choose one</option><option>Archeology</option><option>Infrastructure</option><option>Sub-Bottom Profiling</option><option>Search & Rescue</option><option>Research & Development</option><option>Education & Training</option><option>Other</option></select></label>
+      </div>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn" type="submit">Send inquiry &rarr;</button>
+      <p class="form-note">This opens your email app with the message filled in.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="logo" href="index.html"><img src="images/logo-white.png" alt=""><span class="logo-text">Abbott<small>Underwater Acoustics LLC</small></span></a>
+      <ul>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="collaborations.html">Collaborations</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <p class="copy">&copy; <span data-year></span> Abbott Underwater Acoustics LLC. Depicting the depths.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
