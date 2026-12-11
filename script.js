@@ -10,7 +10,12 @@ if (toggle) toggle.addEventListener('click', () => {
 const io = new IntersectionObserver(entries => entries.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
 }), { threshold: 0.12 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+const reveals = [...document.querySelectorAll('.reveal')];
+reveals.forEach(el => io.observe(el));
+// Fallback: never leave a section hidden once it's on or above the screen
+const sweep = () => reveals.forEach(el => { if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in'); });
+addEventListener('scroll', () => requestAnimationFrame(sweep), { passive: true });
+addEventListener('load', sweep); sweep();
 
 // Projects page: highlight the category pill for the section on screen
 const pills = document.querySelectorAll('.subnav a');
@@ -35,3 +40,26 @@ if (form) form.addEventListener('submit', e => {
   const body = `${d.message}\n\n— ${d.name}\n${d.email}${d.org ? '\n' + d.org : ''}`;
   location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
+
+// Header shadow once the page scrolls
+const header = document.querySelector('.site-header');
+const onScroll = () => header && header.classList.toggle('scrolled', scrollY > 10);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+// Close the mobile menu after tapping a link
+document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => {
+  menu && menu.classList.remove('open'); toggle && toggle.setAttribute('aria-expanded', 'false');
+}));
+
+// Lightbox for photo galleries
+document.querySelectorAll('[data-lightbox]').forEach(link => link.addEventListener('click', e => {
+  e.preventDefault();
+  const box = document.createElement('div');
+  box.className = 'lightbox'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+  const alt = link.querySelector('img')?.alt || '';
+  box.innerHTML = `<button aria-label="Close">&times;</button><img src="${link.href}" alt="${alt}">`;
+  const close = () => { box.remove(); document.removeEventListener('keydown', esc); link.focus(); };
+  const esc = ev => ev.key === 'Escape' && close();
+  box.addEventListener('click', close); document.addEventListener('keydown', esc);
+  document.body.appendChild(box); box.querySelector('button').focus();
+}));

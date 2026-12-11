@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | Abbott Underwater Acoustics</title>
 <meta name="description" content="About Brian Abbott, owner and founder of Abbott Underwater Acoustics LLC.">
+<meta name="theme-color" content="#0A141A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abbott Underwater Acoustics">
+<meta property="og:title" content="About | Abbott Underwater Acoustics">
+<meta property="og:description" content="About Brian Abbott, owner and founder of Abbott Underwater Acoustics LLC.">
+<meta property="og:image" content="https://tejasvsp-prog.github.io/abbot/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/logo-white.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,6 +19,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="wrap nav" aria-label="Main">
     <a class="logo" href="index.html" aria-label="Abbott Underwater Acoustics home">
@@ -30,14 +38,14 @@
     </ul>
   </nav>
 </header>
-<main>
+<main id="main">
 
 <section class="page-hero"><div class="wrap">
   <span class="eyebrow">About</span><h1>Who we are</h1>
 </div></section>
 <section>
   <div class="wrap split">
-    <div class="frame reveal" style="aspect-ratio:4/4.4"><img src="images/home-2.jpg" alt="Brian Abbott aboard a survey boat"></div>
+    <div class="frame reveal" style="aspect-ratio:4/4.4"><img src="images/home-2.jpg" srcset="images/sm/home-2.jpg 900w, images/home-2.jpg 2000w" sizes="(max-width: 900px) 100vw, 50vw" alt="Brian Abbott aboard a survey boat" loading="lazy"></div>
     <div class="reveal">
       <h2>Brian Abbott</h2>
       <p style="color:var(--title);font-weight:700;margin-top:-.4em">Owner &amp; Founder</p>
@@ -52,13 +60,21 @@
     </div>
   </div>
 </section>
+<section>
+  <div class="wrap">
+    <div class="section-head reveal"><div><span class="eyebrow">Expertise</span><h2>Areas of expertise</h2></div></div>
+    <ul class="expertise reveal">
+      <li>Bridges</li><li>Dams</li><li>Ports &amp; harbors</li><li>Tunnels</li><li>Maritime archaeology</li><li>POW/MIA investigations</li><li>Search &amp; rescue</li><li>Hydrographic surveying</li><li>Training &amp; teaching</li>
+    </ul>
+  </div>
+</section>
 <section class="alt">
   <div class="wrap">
     <div class="section-head reveal"><div><span class="eyebrow">In the field</span><h2>On the water</h2></div></div>
     <div class="gallery">
-      <div class="frame reveal"><img src="images/home-3.jpg" alt="Brian Abbott and a colleague on a research vessel deck" loading="lazy"></div>
-      <div class="frame reveal"><img src="images/home-4.jpg" alt="Brian Abbott with a towed side-scan sonar on deck" loading="lazy"></div>
-      <div class="frame reveal"><img src="images/research-development.jpg" alt="Deploying equipment from a vessel crane" loading="lazy" style="object-position:center 30%"></div>
+      <a class="frame reveal zoom" href="images/home-3.jpg" data-lightbox><img src="images/home-3.jpg" srcset="images/sm/home-3.jpg 900w, images/home-3.jpg 2000w" sizes="(max-width: 760px) 100vw, 33vw" alt="Brian Abbott and a colleague on a research vessel deck" loading="lazy"></a>
+      <a class="frame reveal zoom" href="images/home-4.jpg" data-lightbox><img src="images/home-4.jpg" srcset="images/sm/home-4.jpg 900w, images/home-4.jpg 2000w" sizes="(max-width: 760px) 100vw, 33vw" alt="Brian Abbott with a towed side-scan sonar on deck" loading="lazy"></a>
+      <a class="frame reveal zoom" href="images/research-development.jpg" data-lightbox><img src="images/research-development.jpg" srcset="images/sm/research-development.jpg 900w, images/research-development.jpg 2000w" sizes="(max-width: 760px) 100vw, 33vw" alt="Deploying equipment from a vessel crane" loading="lazy" style="object-position:center 30%"></a>
     </div>
   </div>
 </section>
